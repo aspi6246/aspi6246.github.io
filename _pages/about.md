@@ -50,7 +50,8 @@ Working Papers
 Discussions
 ======
 
-1. **Forecast Dispersion and the Price Impact of Macroeconomic News** by Samia Badidi — 2026 Melbourne Asset Pricing Meeting. [[Slides]](/files/Badidi_discussion_Spina.pdf)
+1. **Death without Jackpot: Credit-State Resolution and the Distress Anomaly** by Zhuoran Li and Yiru Penny Wang — 2026 FIRN Annual Conference. [[Slides]](/files/LiWang_discussion_Spina.pdf)
+2. **Forecast Dispersion and the Price Impact of Macroeconomic News** by Samia Badidi — 2026 Melbourne Asset Pricing Meeting. [[Slides]](/files/Badidi_discussion_Spina.pdf)
 
 <br>
 
